@@ -1,0 +1,1 @@
+The data and insights team maintains and iterates a reporting environment the provides information for the determination of grant funding, effective contract management and  enablement of policy and assurance for the core teacher CPD programmes. 
