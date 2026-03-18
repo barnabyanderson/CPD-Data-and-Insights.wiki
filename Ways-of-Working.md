@@ -9,7 +9,18 @@ Each work item will be refined to a basic standard (definition of ready) before 
 * Clear description and/or list of tasks
 * Enough information to be estimable 
 
-We will 
+**Ceremonies**
+
+Stand up - 15 minute meeting three times a week for each team to brief the others on progress and obstacles in the active sprint. Generally the lead will host but this meeting can be run by the team 
+
+Sprint Planning - 45 minute meeting once every two weeks to assess readiness for delivery of items at the top of the backlog and agree what to take into the upcoming sprint. Generally the lead will host but this meeting can be run by the team. 
+
+Backlog Refinement - 45 minute meeting once every two weeks to ensure the backlog contains the appropriate items, that they are prioritised and that the items at the top are ready for delivery. 
+
+Retrospective - 1 hour session once every four weeks to reflect on how the last two sprints went and identifies ways to improve. Generally the lead will host but this meeting can be run by the team.
+
+
+
 
 
 
