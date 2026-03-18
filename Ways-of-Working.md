@@ -15,7 +15,7 @@ Stand up - 15 minute meeting three times a week for each team to brief the other
 
 Sprint Planning - 45 minute meeting once every two weeks to assess readiness for delivery of items at the top of the backlog and agree what to take into the upcoming sprint. Generally the lead will host but this meeting can be run by the team. 
 
-Backlog Refinement - 45 minute meeting once every two weeks to ensure the backlog contains the appropriate items, that they are prioritised and that the items at the top are ready for delivery. 
+Backlog Refinement - 45 minute meeting once every two weeks to ensure the backlog contains the appropriate items, that they are prioritised and that the items at the top are ready for delivery. This session is run by the lead.
 
 Retrospective - 1 hour session once every four weeks to reflect on how the last two sprints went and identifies ways to improve. Generally the lead will host but this meeting can be run by the team.
 
