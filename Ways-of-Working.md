@@ -9,6 +9,8 @@ Each work item will be refined to a basic standard (definition of ready) before 
 * Clear description and/or list of tasks
 * Enough information to be estimable 
 
+We will 
+
 
 
 
