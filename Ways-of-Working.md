@@ -23,6 +23,22 @@ Retrospective - 1 hour session once every four weeks to reflect on how the last 
 
 Strategic objectives will define multi-year direction for the team; these will used to a derive  dynamic product roadmap from which quarterly OKRs will be created. From this framework the backlog will be regularly refined and sprints planned with precise work items. This approach enables user centred product strategy whilst assuring delivery confidence and helping to avoid context shifting.
 
+**Product Lifecycle Management**
+
+The principles of design thinking will be used in  the following approach to product lifecycle management 
+
+* Understand user needs and gather high level stories/requirements
+* Develop problem statements and ideate
+* Prototype where appropriate and test with users
+* MVP scope, refine requirements and build
+* Test from a user and technical perspective and deploy to production
+* Gather user feedback, analyse data and iterate
+* Retire when measurable use case is no longer present
+
+
+
+
+
 
 
 
