@@ -19,6 +19,13 @@ Backlog Refinement - 45 minute meeting once every two weeks to ensure the backlo
 
 Retrospective - 1 hour session once every four weeks to reflect on how the last two sprints went and identifies ways to improve. Generally the product/delivery manager will host but this meeting can be run by the team.
 
+**Planning**
+
+Strategic objectives will define multi-year direction for the team; these will used to a derive  dynamic product roadmap from which quarterly OKRs will be created. From this framework the backlog will be regularly refined and sprints planned with precise work items. This approach enables user centred product strategy whilst assuring delivery confidence and helping to avoid context shifting.
+
+
+
+
 
 
 
